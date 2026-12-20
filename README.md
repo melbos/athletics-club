@@ -5,8 +5,7 @@
 ![Athletics Club, Classic design](screenshot.png)
 
 Block theme for recreational running and athletics clubs. Four designs to choose from in
-**Appearance → Editor → Styles**: Classic, Light, Dark, City. A club's own logo, photos and texts go
-in a child theme, never in this theme.
+**Appearance → Editor → Styles**: Classic, Light, Dark, City.
 
 ## Architecture
 
