@@ -10,8 +10,6 @@ in a child theme, never in this theme.
 
 ## Architecture
 
-Like the Sage themes of apotheke.com / apotheken-websites.de, adapted to a block theme:
-
 | Layer | Where | Naming |
 |---|---|---|
 | PHP, object oriented | `app/` (namespace `AthleticsClub`, PSR-4, `composer.json`) | one class per job: `Theme`, `Setup`, `Assets`, `Designs`, `Sections`, `Submenu`, `DesignContent`, `Patterns` |
