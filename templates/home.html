@@ -1,0 +1,43 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:group {"metadata":{"name":"Page title"},"className":"c-block b-page-header b-page-header--band","layout":{"type":"default"}} -->
+<div class="wp-block-group c-block b-page-header b-page-header--band"><!-- wp:group {"className":"o-container b-page-header__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group o-container b-page-header__inner"><!-- wp:html -->
+<span class="b-page-header__bar" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:pattern {"slug":"athletics-club/hidden-label-club"} /-->
+
+<!-- wp:pattern {"slug":"athletics-club/hidden-title-news"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"main","className":"b-post-list","layout":{"type":"default"}} -->
+<main class="wp-block-group b-post-list"><!-- wp:group {"className":"o-container","layout":{"type":"default"}} -->
+<div class="wp-block-group o-container"><!-- wp:query {"queryId":1,"query":{"perPage":12,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[]}} -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"b-post-list__grid","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"c-post-card","layout":{"type":"default"}} -->
+<div class="wp-block-group c-post-card"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->
+
+<!-- wp:post-terms {"term":"category","className":"c-label c-post-card__label"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true,"className":"c-post-card__title"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"className":"c-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:pattern {"slug":"athletics-club/hidden-no-results"} /-->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->

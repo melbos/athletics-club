@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A runner in stride, drawn for the Athletics Club theme. GPLv2 or later. -->
+  <circle cx="71" cy="20" r="11" fill="#000" stroke="none"/>
+  <path d="M64 36 L52 66" stroke-width="16"/>
+  <path d="M63 40 L80 52 L96 44" stroke-width="12"/>
+  <path d="M60 42 L44 48 L34 62" stroke-width="12"/>
+  <path d="M52 66 L72 80 L66 104" stroke-width="12"/>
+  <path d="M52 66 L36 84 L16 82" stroke-width="12"/>
+</svg>

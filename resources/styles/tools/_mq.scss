@@ -1,0 +1,20 @@
+// Media queries, mobile first: @include mq(md) { ... }
+@use 'sass:map';
+
+$breakpoints: (
+  sm: 600px,
+  md: 900px,
+  lg: 1200px,
+);
+
+@mixin mq($name) {
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+@mixin mq-down($name) {
+  @media (max-width: map.get($breakpoints, $name) - 1px) {
+    @content;
+  }
+}

@@ -1,0 +1,51 @@
+// Resets for the block markup, so blocks and components start from zero.
+
+.wp-site-blocks > * + * {
+  margin-block-start: 0;
+}
+
+// Parts made from a design: the design sets every margin and size itself, starting from the
+// browser defaults it was drawn with (the rest of the site uses the theme.json values).
+.c-design {
+  font-size: 16px;
+  line-height: normal;
+
+  :where(h1, h2, h3, h4, h5, h6, p, figure, blockquote) {
+    margin: 0;
+  }
+
+  :where(.wp-block-group, .wp-block-buttons) {
+    margin-block-start: 0;
+  }
+
+  .wp-block-group {
+    box-sizing: content-box;
+  }
+
+  svg {
+    display: block;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+// Nothing of a design may be wider than a phone screen.
+@media (max-width: 760px) {
+  .c-design {
+    overflow-x: clip;
+
+    :where(.wp-block-group) {
+      max-width: 100%;
+    }
+  }
+}
+
+// The site's own logo (Designs::site_logo) is shown as it is: the sample logo's invert and blend
+// filters are for a black-on-white image only.
+img.is-site-logo {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  object-fit: contain;
+}

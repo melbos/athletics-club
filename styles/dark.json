@@ -1,0 +1,119 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Base",
+					"slug": "base",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Surface",
+					"slug": "surface",
+					"color": "#F1F3F5"
+				},
+				{
+					"name": "Contrast",
+					"slug": "contrast",
+					"color": "#0B1220"
+				},
+				{
+					"name": "Muted text",
+					"slug": "muted",
+					"color": "#475569"
+				},
+				{
+					"name": "Primary",
+					"slug": "primary",
+					"color": "#0B1220"
+				},
+				{
+					"name": "On primary",
+					"slug": "on-primary",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Accent",
+					"slug": "accent",
+					"color": "#8CD600"
+				},
+				{
+					"name": "On accent",
+					"slug": "on-accent",
+					"color": "#0B1220"
+				},
+				{
+					"name": "Secondary",
+					"slug": "secondary",
+					"color": "#19B8CF"
+				},
+				{
+					"name": "Tertiary",
+					"slug": "tertiary",
+					"color": "#1F3FB0"
+				},
+				{
+					"name": "Soft",
+					"slug": "soft",
+					"color": "#E2E8F0"
+				},
+				{
+					"name": "Border",
+					"slug": "border",
+					"color": "#D9DEE5"
+				}
+			]
+		},
+		"custom": {
+			"design": "dark",
+			"ui": {
+				"page": "#F1F3F5",
+				"text": "#0B1220",
+				"muted": "#475569",
+				"heading": "#0B1220",
+				"link": "#1F3FB0",
+				"accent": "#8CD600",
+				"label": "#1F3FB0",
+				"rule": "#D9DEE5",
+				"band": {
+					"background": "#0B1220",
+					"text": "#FFFFFF",
+					"label": "#8CD600",
+					"muted": "#CBD5E1"
+				},
+				"card": {
+					"background": "#FFFFFF",
+					"border": "1px solid #D9DEE5",
+					"radius": "4px"
+				},
+				"button": {
+					"background": "#8CD600",
+					"text": "#0B1220",
+					"radius": "4px",
+					"transform": "uppercase",
+					"spacing": "0"
+				},
+				"title": {
+					"size": "88px",
+					"weight": "800"
+				}
+			}
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--custom--ui--page)",
+			"text": "var(--wp--custom--ui--text)"
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var(--wp--custom--ui--link)"
+				}
+			}
+		}
+	}
+}

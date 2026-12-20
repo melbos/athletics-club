@@ -1,0 +1,48 @@
+@use '../settings/tokens' as *;
+@use '../tools/mq' as *;
+
+// c-subnav: the pages under a section (O klubu, Utrke) as cards.
+.c-subnav.wp-block-page-list,
+.c-subnav .wp-block-page-list {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include mq(sm) { grid-template-columns: repeat(2, 1fr); }
+  @include mq(md) { grid-template-columns: repeat(3, 1fr); }
+
+  .wp-block-pages-list__item {
+    margin: 0;
+  }
+
+  .wp-block-pages-list__item__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-sizing: border-box;
+    height: 100%;
+    padding: 24px 26px;
+    border: ui(card--border);
+    border-radius: ui(card--radius);
+    background: ui(card--background);
+    color: ui(heading);
+    font-family: $font-heading;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.05;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    &::after {
+      content: '→';
+      color: ui(label);
+    }
+
+    &:hover {
+      border-color: ui(accent);
+    }
+  }
+}

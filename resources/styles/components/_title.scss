@@ -1,0 +1,16 @@
+@use '../settings/tokens' as *;
+
+// c-title: section and page titles in the club's heading type.
+.c-title:not(.c-design *) {
+  margin: 0;
+  font-family: $font-heading;
+  font-weight: ui(title--weight);
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: ui(heading);
+
+  &.c-title--page {
+    font-size: clamp(44px, 7vw, ui(title--size));
+    color: ui(band--text);
+  }
+}

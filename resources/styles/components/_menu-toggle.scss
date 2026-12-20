@@ -1,0 +1,148 @@
+// c-menu-toggle: the menu button of the header on phones and tablets. Below 1024px the header's
+// menu (.c-header__nav; :not(#_) lifts it above the designs' own nav rules) folds away; the button opens it under the logo (js-menu-toggle, is-menu-open on
+// the header). Colours come from the design's header (currentColor).
+
+$menu-breakpoint: 1024px;
+
+.c-menu-toggle {
+  display: none;
+}
+
+@media (max-width: $menu-breakpoint) {
+  .c-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin-left: auto;
+    padding: 8px 12px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: inherit;
+    background: none;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &__bars,
+    &__bars::before,
+    &__bars::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: currentColor;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    &__bars {
+      position: relative;
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        left: 0;
+      }
+
+      &::before { top: -6px; }
+      &::after { top: 6px; }
+    }
+
+    &[aria-expanded='true'] .c-menu-toggle__bars {
+      background: transparent;
+
+      &::before { transform: translateY(6px) rotate(45deg); }
+      &::after { transform: translateY(-6px) rotate(-45deg); }
+    }
+  }
+
+  // Narrow phones: the button shows only its icon, so it fits next to the logo.
+  @media (max-width: 480px) {
+    .c-menu-toggle {
+      padding: 8px 12px;
+
+      &__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+    }
+
+    .c-header :where(.c-header__media) {
+      flex: 0 1 auto;
+      min-width: 0;
+    }
+
+    .c-header :where(.c-header__image) {
+      max-width: calc(100vw - 120px);
+    }
+
+    .c-header :where(.c-header__image img) {
+      max-height: 48px;
+      object-fit: contain;
+      object-position: left center;
+    }
+  }
+
+  // The header row wraps: logo and button on top, the open menu below them.
+  .c-header :where(.c-header__group, .c-header__inner) {
+    flex-wrap: wrap;
+  }
+
+  .c-header .c-header__nav:not(#_) {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    order: 10;
+    padding: 8px 0 4px;
+
+    > * {
+      padding: 12px 0;
+      border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+    }
+  }
+
+  .c-header.is-menu-open .c-header__nav:not(#_) {
+    display: flex;
+  }
+
+  // The drop-down list sits in the folded menu, indented, and opens with its own button.
+  .c-header .c-header__nav:not(#_) .c-submenu {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .c-header .c-header__nav:not(#_) .c-submenu__toggle {
+    width: 44px;
+    height: 32px;
+  }
+
+  .c-header .c-header__nav:not(#_) .c-submenu__list {
+    position: static;
+    flex-basis: 100%;
+    min-width: 0;
+    margin: 8px 0 0;
+    padding: 0 0 0 16px;
+    display: none;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    background: none;
+    box-shadow: none;
+    border: 0;
+
+    &::before { display: none; }
+  }
+
+  .c-header .c-header__nav:not(#_) .c-submenu.is-open .c-submenu__list {
+    display: block;
+  }
+}

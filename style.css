@@ -1,0 +1,17 @@
+/*
+Theme Name: Athletics Club
+Theme URI: https://github.com/melbos/athletics-club
+Author: Melita Poropat
+Author URI: https://profiles.wordpress.org/mebo/
+Description: A block theme for recreational running and athletics clubs. Four designs to choose from (Classic, Light, Dark and City), each with its own homepage, header and footer, and blocks for a hero, races, club news, blog posts, a club quote, sponsors, contact details and a call to join. Add your own logo and it shows in every design.
+Requires at least: 6.7
+Tested up to: 7.2
+Requires PHP: 8.1
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: athletics-club
+Tags: blog, news, one-column, wide-blocks, block-styles, block-patterns, full-site-editing, style-variations, custom-colors, custom-logo, editor-style, featured-images, translation-ready
+*/
+
+/* Styles: resources/styles (SCSS), built to public/css/app.css by bin/build. */

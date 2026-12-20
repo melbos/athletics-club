@@ -1,0 +1,34 @@
+// c-btn: a button. Inside a design part the design gives every button its look, so this only
+// clears the core button styles. Elsewhere it takes the look of the active design.
+@use '../settings/tokens' as *;
+
+.c-buttons--inline,
+.c-design .c-btn {
+  display: contents;
+}
+
+.c-design .c-btn .wp-block-button__link {
+  display: inline-block;
+  width: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: none;
+}
+
+.c-btn:not(.c-design .c-btn) .wp-block-button__link,
+.wp-element-button:not(.c-design *) {
+  border-radius: ui(button--radius);
+  background: ui(button--background);
+  color: ui(button--text);
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: ui(button--transform);
+  letter-spacing: ui(button--spacing);
+  padding: 12px 22px;
+}

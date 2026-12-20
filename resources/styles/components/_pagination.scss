@@ -1,0 +1,21 @@
+@use '../settings/tokens' as *;
+
+// c-pagination: pages of a news list.
+.c-pagination {
+  margin-top: 48px;
+  gap: 8px;
+  font-weight: 700;
+
+  a,
+  .current {
+    padding: 8px 14px;
+    border-radius: ui(button--radius);
+    color: ui(heading);
+    text-decoration: none;
+  }
+
+  .current {
+    background: ui(band--background);
+    color: ui(band--text);
+  }
+}

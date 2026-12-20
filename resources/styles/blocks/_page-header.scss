@@ -1,0 +1,31 @@
+@use '../settings/tokens' as *;
+
+// b-page-header: the title band at the top of every page that is not the homepage.
+.b-page-header {
+  box-sizing: border-box;
+  padding: 72px 0 64px;
+  background: ui(band--background);
+  color: ui(band--text);
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  &__bar {
+    width: 96px;
+    height: 4px;
+    background: ui(accent);
+  }
+
+  .c-label {
+    color: ui(band--label);
+  }
+
+  &__meta {
+    margin: 0;
+    color: ui(band--muted);
+    font-size: 15px;
+  }
+}

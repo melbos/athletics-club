@@ -1,0 +1,43 @@
+@use '../settings/tokens' as *;
+
+// c-table: results, records and member lists.
+.c-table,
+.c-prose .wp-block-table {
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+    background: ui(card--background);
+  }
+
+  th,
+  td {
+    padding: 12px 14px;
+    border: 0;
+    border-bottom: 1px solid ui(rule);
+    text-align: left;
+  }
+
+  thead th,
+  thead td {
+    background: ui(band--background);
+    color: ui(band--text);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  tbody tr:hover {
+    background: color-mix(in srgb, ui(accent) 12%, transparent);
+  }
+
+  figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    color: ui(muted);
+  }
+}

@@ -1,0 +1,44 @@
+@use '../settings/tokens' as *;
+
+// c-prose: text written in the editor (pages and posts).
+.c-prose {
+  font-size: 18px;
+  line-height: 1.65;
+  color: ui(text);
+
+  > * + * {
+    margin-block-start: 1.1em;
+  }
+
+  :where(h2, h3, h4) {
+    margin-block: 1.8em 0.5em;
+    font-family: $font-heading;
+    font-weight: 800;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: ui(heading);
+  }
+
+  h2 { font-size: 40px; }
+  h3 { font-size: 30px; }
+  h4 { font-size: 24px; }
+
+  a:not(.wp-element-button) {
+    color: ui(link);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+
+  blockquote,
+  .wp-block-quote {
+    margin-inline: 0;
+    padding: 4px 0 4px 24px;
+    border-left: 6px solid ui(accent);
+    font-size: 20px;
+    font-style: italic;
+  }
+
+  img {
+    border-radius: ui(card--radius);
+  }
+}

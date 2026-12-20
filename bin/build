@@ -1,0 +1,11 @@
+#!/bin/sh
+# Builds public/ from resources/: SCSS with Dart Sass (brew install dart-sass), JS copied as ES modules.
+# Usage: bin/build            build once
+#        bin/build --watch    rebuild CSS on every change
+set -e
+cd "$(dirname "$0")/.."
+mkdir -p public/css public/js
+rsync -a --delete resources/scripts/ public/js/
+exec sass --no-source-map --style=compressed \
+	resources/styles/app.scss:public/css/app.css \
+	resources/styles/editor.scss:public/css/editor.css "$@"

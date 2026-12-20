@@ -1,0 +1,31 @@
+@use '../settings/tokens' as *;
+
+// b-content: the page body under the page header.
+.b-content {
+  padding: 64px 0 96px;
+  background: ui(page);
+
+  &__image {
+    margin: 0 0 40px;
+
+    img {
+      width: 100%;
+      border-radius: ui(card--radius);
+    }
+  }
+
+  &__footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid ui(rule);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    font-weight: 600;
+
+    a {
+      color: ui(link);
+    }
+  }
+}

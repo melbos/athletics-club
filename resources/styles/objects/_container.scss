@@ -1,0 +1,14 @@
+@use '../settings/tokens' as *;
+
+// o-container: centred content with side padding. --narrow for reading text.
+.o-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: $container + 2 * $gutter;
+  margin-inline: auto;
+  padding-inline: $gutter;
+
+  &--narrow {
+    max-width: $container-narrow + 2 * $gutter;
+  }
+}

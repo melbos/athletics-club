@@ -1,0 +1,50 @@
+@use '../settings/tokens' as *;
+@use '../tools/mq' as *;
+
+// b-contact: the club's contact details as label + value cards.
+.b-contact {
+  display: grid;
+  gap: 18px;
+
+  @include mq(sm) { grid-template-columns: repeat(2, 1fr); }
+
+  &__item {
+    margin: 0 !important;
+  }
+
+  &__value {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+    color: ui(heading);
+
+    a {
+      color: inherit;
+    }
+  }
+}
+
+// Variant "list": label and value on one line, no boxes.
+.b-contact--list {
+  grid-template-columns: 1fr !important;
+  gap: 0;
+
+  .b-contact__item {
+    display: flex;
+    gap: 24px;
+    align-items: baseline;
+    padding: 14px 0;
+    border: 0;
+    border-bottom: 1px solid var(--wp--custom--ui--rule);
+    border-radius: 0;
+    background: none;
+
+    > * + * {
+      margin: 0;
+    }
+
+    .c-label {
+      flex: 0 0 160px;
+    }
+  }
+}

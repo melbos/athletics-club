@@ -1,0 +1,14 @@
+{
+	"name": "melbos/athletics-club",
+	"description": "Block theme for recreational running and athletics clubs.",
+	"type": "wordpress-theme",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1"
+	},
+	"autoload": {
+		"psr-4": {
+			"AthleticsClub\\": "app/"
+		}
+	}
+}

@@ -1,0 +1,1494 @@
+# Copyright (C) 2026 Melita Poropat
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Athletics Club 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/athletics-club\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-20T17:04:38+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: athletics-club\n"
+
+#. Theme Name of the theme
+#: style.css
+#: patterns/footer-city.php:25
+#: patterns/footer-dark.php:25
+#: patterns/footer-light.php:25
+msgid "Athletics Club"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/melbos/athletics-club"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A block theme for recreational running and athletics clubs. Four designs to choose from (Classic, Light, Dark and City), each with its own homepage, header and footer, and blocks for a hero, races, club news, blog posts, a club quote, sponsors, contact details and a call to join. Add your own logo and it shows in every design."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Melita Poropat"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://profiles.wordpress.org/mebo/"
+msgstr ""
+
+#: app/Designs.php:39
+#: app/Sections.php:67
+#: app/Sections.php:83
+#: app/Sections.php:99
+#: app/Sections.php:186
+#: app/Sections.php:202
+#: app/Sections.php:218
+#: app/Sections.php:234
+#: app/Sections.php:250
+#: app/Sections.php:266
+#: app/Sections.php:322
+#: app/Sections.php:338
+#: app/Sections.php:391
+#: app/Sections.php:407
+#: app/Sections.php:423
+msgid "Classic"
+msgstr ""
+
+#: app/Designs.php:40
+#: app/Sections.php:68
+#: app/Sections.php:84
+#: app/Sections.php:187
+#: app/Sections.php:203
+#: app/Sections.php:219
+#: app/Sections.php:235
+#: app/Sections.php:251
+#: app/Sections.php:267
+#: app/Sections.php:323
+#: app/Sections.php:339
+#: app/Sections.php:392
+#: app/Sections.php:408
+#: app/Sections.php:424
+msgid "Light"
+msgstr ""
+
+#: app/Designs.php:41
+#: app/Sections.php:69
+#: app/Sections.php:85
+#: app/Sections.php:188
+#: app/Sections.php:204
+#: app/Sections.php:220
+#: app/Sections.php:236
+#: app/Sections.php:252
+#: app/Sections.php:268
+#: app/Sections.php:324
+#: app/Sections.php:340
+#: app/Sections.php:393
+#: app/Sections.php:409
+#: app/Sections.php:425
+msgid "Dark"
+msgstr ""
+
+#: app/Designs.php:42
+#: app/Sections.php:70
+#: app/Sections.php:86
+#: app/Sections.php:189
+#: app/Sections.php:205
+#: app/Sections.php:221
+#: app/Sections.php:237
+#: app/Sections.php:253
+#: app/Sections.php:269
+#: app/Sections.php:325
+#: app/Sections.php:341
+#: app/Sections.php:394
+#: app/Sections.php:410
+#: app/Sections.php:426
+msgid "City"
+msgstr ""
+
+#: app/Designs.php:61
+msgid "Homepage of the chosen design"
+msgstr ""
+
+#: app/Designs.php:62
+msgid "Header of the chosen design"
+msgstr ""
+
+#: app/Designs.php:63
+msgid "Footer of the chosen design"
+msgstr ""
+
+#: app/Patterns.php:26
+msgid "Club homepages"
+msgstr ""
+
+#: app/Patterns.php:27
+msgid "Full homepages, one for each design of the theme."
+msgstr ""
+
+#: app/Patterns.php:33
+msgid "Club pages"
+msgstr ""
+
+#: app/Patterns.php:34
+msgid "Page sections: contact, sponsors, results tables."
+msgstr ""
+
+#: app/Sections.php:59
+msgid "Blog and quote"
+msgstr ""
+
+#: app/Sections.php:60
+msgid "The club motto next to the latest blog posts."
+msgstr ""
+
+#: app/Sections.php:75
+#: patterns/header-city.php:46
+#: patterns/header-dark.php:47
+#: patterns/header-light.php:53
+msgid "Blog"
+msgstr ""
+
+#: app/Sections.php:76
+msgid "Posts from the club blog."
+msgstr ""
+
+#: app/Sections.php:91
+msgid "Card"
+msgstr ""
+
+#: app/Sections.php:92
+msgid "A box with content."
+msgstr ""
+
+#: app/Sections.php:100
+msgid "Highlighted"
+msgstr ""
+
+#: app/Sections.php:107
+msgid "Label"
+msgstr ""
+
+#: app/Sections.php:113
+msgid "Card text"
+msgstr ""
+
+#: app/Sections.php:119
+#: patterns/footer-city.php:35
+#: patterns/footer-classic.php:32
+#: patterns/footer-dark.php:35
+#: patterns/footer-light.php:35
+#: patterns/header-city.php:52
+#: patterns/header-classic.php:49
+#: patterns/header-dark.php:53
+#: patterns/header-light.php:59
+msgid "Contact"
+msgstr ""
+
+#: app/Sections.php:120
+msgid "Contact details as cards."
+msgstr ""
+
+#: app/Sections.php:127
+msgid "Cards"
+msgstr ""
+
+#: app/Sections.php:128
+#: app/Sections.php:355
+msgid "List"
+msgstr ""
+
+#: app/Sections.php:141
+msgid "E-mail"
+msgstr ""
+
+#: app/Sections.php:163
+msgid "Address"
+msgstr ""
+
+#: app/Sections.php:170
+#: patterns/footer-city.php:36
+#: patterns/footer-classic.php:33
+#: patterns/footer-dark.php:36
+#: patterns/footer-light.php:36
+msgid "123 Harbour Road, Riverside"
+msgstr ""
+
+#: app/Sections.php:178
+#: patterns/header-city.php:30
+#: patterns/header-classic.php:31
+#: patterns/header-dark.php:31
+#: patterns/header-light.php:37
+#: patterns/home-classic.php:64
+msgid "How we run"
+msgstr ""
+
+#: app/Sections.php:179
+msgid "Three short points about how the club works."
+msgstr ""
+
+#: app/Sections.php:194
+msgid "Footer"
+msgstr ""
+
+#: app/Sections.php:195
+msgid "Footer with contact details and links."
+msgstr ""
+
+#: app/Sections.php:210
+msgid "Header"
+msgstr ""
+
+#: app/Sections.php:211
+msgid "Site header with logo and menu."
+msgstr ""
+
+#: app/Sections.php:226
+msgid "Hero"
+msgstr ""
+
+#: app/Sections.php:227
+msgid "The top of the homepage: the club message, a photo and buttons."
+msgstr ""
+
+#: app/Sections.php:242
+msgid "Join"
+msgstr ""
+
+#: app/Sections.php:243
+msgid "A call to join the club."
+msgstr ""
+
+#: app/Sections.php:258
+#: patterns/header-city.php:42
+#: patterns/header-classic.php:43
+#: patterns/header-dark.php:43
+#: patterns/header-light.php:49
+#: patterns/hidden-label-news.php:14
+#: patterns/hidden-title-news.php:14
+msgid "News"
+msgstr ""
+
+#: app/Sections.php:259
+msgid "Club news."
+msgstr ""
+
+#: app/Sections.php:274
+#: app/Sections.php:306
+msgid "Page title"
+msgstr ""
+
+#: app/Sections.php:275
+msgid "A band with the title at the top of a page."
+msgstr ""
+
+#: app/Sections.php:282
+msgid "Colour band"
+msgstr ""
+
+#: app/Sections.php:283
+msgid "No background"
+msgstr ""
+
+#: app/Sections.php:314
+msgid "Quote"
+msgstr ""
+
+#: app/Sections.php:315
+msgid "The club motto."
+msgstr ""
+
+#: app/Sections.php:330
+#: patterns/header-city.php:34
+#: patterns/header-classic.php:35
+#: patterns/header-dark.php:35
+#: patterns/header-light.php:41
+#: patterns/home-city.php:66
+#: patterns/home-city.php:192
+#: patterns/home-classic.php:119
+#: patterns/home-light.php:236
+msgid "Races"
+msgstr ""
+
+#: app/Sections.php:331
+msgid "A list of races with dates and entry links."
+msgstr ""
+
+#: app/Sections.php:346
+#: patterns/footer-classic.php:46
+msgid "Sponsors"
+msgstr ""
+
+#: app/Sections.php:347
+msgid "Sponsor logos and names."
+msgstr ""
+
+#: app/Sections.php:354
+msgid "Grid"
+msgstr ""
+
+#: app/Sections.php:375
+msgid "Sponsor name"
+msgstr ""
+
+#: app/Sections.php:383
+msgid "Club statement"
+msgstr ""
+
+#: app/Sections.php:384
+msgid "A short statement about what the club is."
+msgstr ""
+
+#: app/Sections.php:399
+msgid "Top bar"
+msgstr ""
+
+#: app/Sections.php:400
+msgid "A short notice above the header."
+msgstr ""
+
+#: app/Sections.php:415
+msgid "Values"
+msgstr ""
+
+#: app/Sections.php:416
+msgid "What the club offers, with the club motto."
+msgstr ""
+
+#. translators: %s: menu item, e.g. "About".
+#: app/Submenu.php:41
+#, php-format
+msgid "Sub-pages: %s"
+msgstr ""
+
+#: patterns/footer-city.php
+msgctxt "Pattern title"
+msgid "Footer: City"
+msgstr ""
+
+#: patterns/footer-city.php
+msgctxt "Pattern description"
+msgid "The footer of the City design."
+msgstr ""
+
+#: patterns/footer-city.php:29
+#: patterns/footer-dark.php:29
+#: patterns/footer-light.php:29
+msgid "A recreational running club that started as a group of friends on the harbour front and became a registered club in 2011."
+msgstr ""
+
+#: patterns/footer-city.php:37
+#: patterns/footer-classic.php:34
+#: patterns/footer-dark.php:37
+#: patterns/footer-light.php:37
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/footer-city.php:38
+#: patterns/footer-classic.php:35
+#: patterns/footer-dark.php:38
+#: patterns/footer-light.php:38
+msgid "President: Alex Morgan"
+msgstr ""
+
+#: patterns/footer-city.php:39
+#: patterns/footer-classic.php:36
+#: patterns/footer-dark.php:39
+#: patterns/footer-light.php:39
+msgid "Secretary: Sam Taylor, +1 555 0100"
+msgstr ""
+
+#: patterns/footer-city.php:45
+#: patterns/footer-classic.php:42
+#: patterns/footer-dark.php:45
+#: patterns/footer-light.php:45
+#: patterns/home-city.php:176
+#: patterns/home-classic.php:270
+#: patterns/home-dark.php:169
+#: patterns/home-light.php:215
+msgid "Club"
+msgstr ""
+
+#: patterns/footer-city.php:46
+#: patterns/footer-classic.php:43
+#: patterns/footer-dark.php:46
+#: patterns/footer-light.php:46
+msgid "Club history"
+msgstr ""
+
+#: patterns/footer-city.php:47
+#: patterns/footer-classic.php:45
+#: patterns/footer-dark.php:47
+#: patterns/footer-light.php:47
+msgid "Club records"
+msgstr ""
+
+#: patterns/footer-city.php:48
+#: patterns/footer-dark.php:48
+#: patterns/footer-light.php:48
+msgid "Facebook"
+msgstr ""
+
+#: patterns/footer-city.php:49
+#: patterns/footer-dark.php:49
+#: patterns/footer-light.php:49
+msgid "Club blog"
+msgstr ""
+
+#: patterns/footer-city.php:55
+#: patterns/footer-classic.php:52
+#: patterns/footer-dark.php:55
+#: patterns/footer-light.php:55
+msgid "© Athletics Club"
+msgstr ""
+
+#: patterns/footer-classic.php
+msgctxt "Pattern title"
+msgid "Footer: Classic"
+msgstr ""
+
+#: patterns/footer-classic.php
+msgctxt "Pattern description"
+msgid "The footer of the Classic design."
+msgstr ""
+
+#: patterns/footer-classic.php:25
+msgid "ATHLETICS CLUB"
+msgstr ""
+
+#: patterns/footer-classic.php:26
+msgid "A recreational running club that started as a group of friends and became a registered club in 2011."
+msgstr ""
+
+#: patterns/footer-classic.php:44
+msgid "Coaches"
+msgstr ""
+
+#: patterns/footer-dark.php
+msgctxt "Pattern title"
+msgid "Footer: Dark"
+msgstr ""
+
+#: patterns/footer-dark.php
+msgctxt "Pattern description"
+msgid "The footer of the Dark design."
+msgstr ""
+
+#: patterns/footer-light.php
+msgctxt "Pattern title"
+msgid "Footer: Light"
+msgstr ""
+
+#: patterns/footer-light.php
+msgctxt "Pattern description"
+msgid "The footer of the Light design."
+msgstr ""
+
+#: patterns/header-city.php
+msgctxt "Pattern title"
+msgid "Header: City"
+msgstr ""
+
+#: patterns/header-city.php
+msgctxt "Pattern description"
+msgid "The header of the City design."
+msgstr ""
+
+#: patterns/header-city.php:20
+#: patterns/header-classic.php:21
+#: patterns/header-dark.php:21
+#: patterns/header-light.php:27
+msgid "Athletics Club, home"
+msgstr ""
+
+#: patterns/header-city.php:25
+#: patterns/header-classic.php:26
+#: patterns/header-dark.php:26
+#: patterns/header-light.php:32
+msgid "Menu"
+msgstr ""
+
+#: patterns/header-city.php:29
+#: patterns/header-classic.php:30
+#: patterns/header-dark.php:30
+#: patterns/header-light.php:36
+msgid "Main menu"
+msgstr ""
+
+#: patterns/header-city.php:38
+#: patterns/header-classic.php:39
+#: patterns/header-dark.php:39
+#: patterns/header-light.php:45
+#: patterns/home-dark.php:91
+msgid "Results"
+msgstr ""
+
+#: patterns/header-city.php:49
+#: patterns/header-classic.php:46
+#: patterns/header-dark.php:50
+#: patterns/header-light.php:56
+msgid "About"
+msgstr ""
+
+#: patterns/header-classic.php
+msgctxt "Pattern title"
+msgid "Header: Classic"
+msgstr ""
+
+#: patterns/header-classic.php
+msgctxt "Pattern description"
+msgid "The header of the Classic design."
+msgstr ""
+
+#: patterns/header-classic.php:54
+#: patterns/header-dark.php:59
+#: patterns/header-light.php:64
+#: patterns/home-city.php:70
+msgid "Join the club"
+msgstr ""
+
+#: patterns/header-dark.php
+msgctxt "Pattern title"
+msgid "Header: Dark"
+msgstr ""
+
+#: patterns/header-dark.php
+msgctxt "Pattern description"
+msgid "The header of the Dark design."
+msgstr ""
+
+#: patterns/header-light.php
+msgctxt "Pattern title"
+msgid "Header: Light"
+msgstr ""
+
+#: patterns/header-light.php
+msgctxt "Pattern description"
+msgid "The header of the Light design."
+msgstr ""
+
+#: patterns/header-light.php:19
+msgid "New club website · Race calendar, results and club news in one place"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "The content of the 404 page."
+msgstr ""
+
+#: patterns/hidden-404.php:20
+msgid "Error 404"
+msgstr ""
+
+#: patterns/hidden-404.php:24
+msgid "Page not found"
+msgstr ""
+
+#: patterns/hidden-404.php:32
+msgid "The page you are looking for does not exist or has moved. Search the site or go back to the homepage."
+msgstr ""
+
+#: patterns/hidden-404.php:35
+msgctxt "search form label"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:35
+msgctxt "search button text"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-label-club.php
+msgctxt "Pattern title"
+msgid "Label: From the club"
+msgstr ""
+
+#: patterns/hidden-label-club.php
+msgctxt "Pattern description"
+msgid "The label above the title of the news page."
+msgstr ""
+
+#: patterns/hidden-label-club.php:14
+#: patterns/home-city.php:124
+#: patterns/home-classic.php:205
+msgid "From the club"
+msgstr ""
+
+#: patterns/hidden-label-news.php
+msgctxt "Pattern title"
+msgid "Label: News"
+msgstr ""
+
+#: patterns/hidden-label-news.php
+msgctxt "Pattern description"
+msgid "The label above the title of an archive."
+msgstr ""
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern title"
+msgid "No posts"
+msgstr ""
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern description"
+msgid "The message shown when a list of posts is empty."
+msgstr ""
+
+#: patterns/hidden-no-results.php:14
+msgid "No posts yet."
+msgstr ""
+
+#: patterns/hidden-title-news.php
+msgctxt "Pattern title"
+msgid "Title: News"
+msgstr ""
+
+#: patterns/hidden-title-news.php
+msgctxt "Pattern description"
+msgid "The title of the news page."
+msgstr ""
+
+#: patterns/home-city.php
+msgctxt "Pattern title"
+msgid "Homepage: City"
+msgstr ""
+
+#: patterns/home-city.php
+msgctxt "Pattern description"
+msgid "The homepage of the City design."
+msgstr ""
+
+#: patterns/home-city.php:22
+#: patterns/home-city.php:158
+#: patterns/home-classic.php:252
+#: patterns/home-dark.php:22
+#: patterns/home-light.php:194
+msgid "Hundreds of runners on a riverside road during a marathon"
+msgstr ""
+
+#: patterns/home-city.php:46
+#: patterns/home-city.php:47
+msgid "RUN"
+msgstr ""
+
+#: patterns/home-city.php:53
+#: patterns/home-classic.php:28
+#: patterns/home-light.php:41
+msgid "Everyone runs at their own pace."
+msgstr ""
+
+#: patterns/home-city.php:57
+msgid "Running club · since 2011"
+msgstr ""
+
+#: patterns/home-city.php:61
+#: patterns/home-classic.php:32
+#: patterns/home-dark.php:40
+#: patterns/home-light.php:45
+msgid "A recreational running club. Train when and where it suits you, and the club is there for you: people who cheer you on, share advice and stand by you, from your first race to the marathon."
+msgstr ""
+
+#: patterns/home-city.php:80
+msgid "Train"
+msgstr ""
+
+#: patterns/home-city.php:84
+msgid "when it suits you"
+msgstr ""
+
+#: patterns/home-city.php:88
+msgid "Your plan, your routes, your pace."
+msgstr ""
+
+#: patterns/home-city.php:94
+msgid "The club is"
+msgstr ""
+
+#: patterns/home-city.php:98
+msgid "your support"
+msgstr ""
+
+#: patterns/home-city.php:102
+msgid "A group that cheers you on and shares advice."
+msgstr ""
+
+#: patterns/home-city.php:108
+msgid "We get together"
+msgstr ""
+
+#: patterns/home-city.php:112
+msgid "at races and beyond"
+msgstr ""
+
+#: patterns/home-city.php:116
+msgid "Club race, annual meeting, end-of-season party."
+msgstr ""
+
+#: patterns/home-city.php:130
+#: patterns/home-classic.php:224
+#: patterns/home-dark.php:129
+#: patterns/home-light.php:162
+msgid "Runners on a city road during a race"
+msgstr ""
+
+#: patterns/home-city.php:134
+#: patterns/home-city.php:148
+#: patterns/home-city.php:162
+#: patterns/home-classic.php:228
+#: patterns/home-classic.php:242
+#: patterns/home-classic.php:256
+#: patterns/home-dark.php:133
+#: patterns/home-dark.php:149
+#: patterns/home-dark.php:159
+#: patterns/home-light.php:167
+#: patterns/home-light.php:183
+#: patterns/home-light.php:199
+msgid "Race report"
+msgstr ""
+
+#: patterns/home-city.php:138
+#: patterns/home-classic.php:232
+#: patterns/home-dark.php:137
+#: patterns/home-light.php:171
+msgid "City Marathon: our first finishers"
+msgstr ""
+
+#: patterns/home-city.php:144
+#: patterns/home-classic.php:238
+#: patterns/home-light.php:178
+msgid "A runner on an empty city road"
+msgstr ""
+
+#: patterns/home-city.php:152
+#: patterns/home-classic.php:246
+#: patterns/home-dark.php:153
+#: patterns/home-light.php:187
+msgid "Lakeside half marathon"
+msgstr ""
+
+#: patterns/home-city.php:166
+#: patterns/home-classic.php:260
+#: patterns/home-dark.php:163
+#: patterns/home-light.php:203
+msgid "Harbour 10K night race"
+msgstr ""
+
+#: patterns/home-city.php:172
+#: patterns/home-classic.php:266
+#: patterns/home-light.php:210
+msgid "Runners on a city street during a marathon"
+msgstr ""
+
+#: patterns/home-city.php:180
+#: patterns/home-classic.php:274
+#: patterns/home-dark.php:173
+#: patterns/home-light.php:219
+msgid "Annual general meeting"
+msgstr ""
+
+#: patterns/home-city.php:186
+msgid "Follow us on Facebook →"
+msgstr ""
+
+#: patterns/home-city.php:197
+#: patterns/home-city.php:219
+#: patterns/home-city.php:241
+#: patterns/home-classic.php:134
+#: patterns/home-classic.php:156
+#: patterns/home-classic.php:178
+#: patterns/home-dark.php:239
+#: patterns/home-dark.php:261
+#: patterns/home-dark.php:283
+#: patterns/home-light.php:247
+#: patterns/home-light.php:265
+#: patterns/home-light.php:283
+msgid "14 Mar"
+msgstr ""
+
+#: patterns/home-city.php:202
+#: patterns/home-classic.php:139
+#: patterns/home-dark.php:244
+#: patterns/home-light.php:57
+#: patterns/home-light.php:251
+msgid "Club Memorial Run"
+msgstr ""
+
+#: patterns/home-city.php:206
+#: patterns/home-dark.php:248
+#: patterns/home-light.php:255
+msgid "Old town → lighthouse · about 17 km together, in stages"
+msgstr ""
+
+#: patterns/home-city.php:212
+#: patterns/home-city.php:234
+#: patterns/home-city.php:256
+#: patterns/home-classic.php:171
+#: patterns/home-classic.php:193
+msgid "Details"
+msgstr ""
+
+#: patterns/home-city.php:224
+#: patterns/home-classic.php:161
+#: patterns/home-dark.php:266
+#: patterns/home-light.php:269
+msgid "Harbour Half Marathon"
+msgstr ""
+
+#: patterns/home-city.php:228
+#: patterns/home-classic.php:165
+#: patterns/home-dark.php:270
+#: patterns/home-light.php:273
+msgid "City centre · 21.1 km and 5 km"
+msgstr ""
+
+#: patterns/home-city.php:246
+#: patterns/home-classic.php:183
+#: patterns/home-dark.php:288
+#: patterns/home-light.php:287
+msgid "Island Half Marathon and 10K"
+msgstr ""
+
+#: patterns/home-city.php:250
+#: patterns/home-classic.php:187
+#: patterns/home-dark.php:292
+#: patterns/home-light.php:291
+msgid "National park · 21.1 km and 10 km"
+msgstr ""
+
+#: patterns/home-city.php:265
+#: patterns/home-classic.php:103
+#: patterns/home-dark.php:319
+#: patterns/home-light.php:305
+msgid "Only the disciplined ones in life are free."
+msgstr ""
+
+#: patterns/home-city.php:269
+#: patterns/home-classic.php:108
+#: patterns/home-dark.php:323
+#: patterns/home-light.php:309
+msgid "Eliud Kipchoge"
+msgstr ""
+
+#: patterns/home-city.php:269
+#: patterns/home-classic.php:109
+#: patterns/home-dark.php:323
+#: patterns/home-light.php:309
+msgid "marathon runner"
+msgstr ""
+
+#: patterns/home-city.php:278
+#: patterns/home-classic.php:284
+#: patterns/home-light.php:315
+msgid "The president's blog"
+msgstr ""
+
+#: patterns/home-city.php:282
+#: patterns/home-classic.php:288
+#: patterns/home-light.php:319
+msgid "Long Run Notes"
+msgstr ""
+
+#: patterns/home-city.php:286
+msgid "Running stories from home and away. New posts show up here as soon as they go live on the blog."
+msgstr ""
+
+#: patterns/home-city.php:293
+#: patterns/home-classic.php:303
+#: patterns/home-dark.php:189
+#: patterns/home-light.php:324
+msgid "15 Nov 2025"
+msgstr ""
+
+#: patterns/home-city.php:297
+#: patterns/home-classic.php:307
+#: patterns/home-dark.php:193
+#: patterns/home-light.php:328
+msgid "A thorny comeback"
+msgstr ""
+
+#: patterns/home-city.php:303
+#: patterns/home-classic.php:313
+#: patterns/home-dark.php:199
+#: patterns/home-light.php:334
+msgid "18 Jul 2025"
+msgstr ""
+
+#: patterns/home-city.php:307
+#: patterns/home-classic.php:317
+#: patterns/home-dark.php:203
+#: patterns/home-light.php:338
+msgid "Old legs, new miles"
+msgstr ""
+
+#: patterns/home-city.php:313
+#: patterns/home-classic.php:323
+#: patterns/home-dark.php:209
+#: patterns/home-light.php:344
+msgid "3 Jul 2025"
+msgstr ""
+
+#: patterns/home-city.php:317
+#: patterns/home-classic.php:327
+#: patterns/home-dark.php:213
+#: patterns/home-light.php:348
+msgid "Three months of training"
+msgstr ""
+
+#: patterns/home-city.php:326
+msgid "Run with us"
+msgstr ""
+
+#: patterns/home-city.php:331
+#: patterns/home-classic.php:342
+#: patterns/home-dark.php:336
+#: patterns/home-light.php:366
+msgid "The yearly membership fee is €60, and €30 for retirees and additional family members. Fill in the application and the club will get back to you."
+msgstr ""
+
+#: patterns/home-city.php:336
+#: patterns/home-classic.php:348
+#: patterns/home-dark.php:342
+#: patterns/home-light.php:372
+msgid "Apply to join"
+msgstr ""
+
+#: patterns/home-classic.php
+msgctxt "Pattern title"
+msgid "Homepage: Classic"
+msgstr ""
+
+#: patterns/home-classic.php
+msgctxt "Pattern description"
+msgid "The homepage of the Classic design."
+msgstr ""
+
+#: patterns/home-classic.php:24
+msgid "Recreational running club"
+msgstr ""
+
+#: patterns/home-classic.php:37
+#: patterns/home-dark.php:87
+msgid "Race calendar"
+msgstr ""
+
+#: patterns/home-classic.php:41
+msgid "How to join"
+msgstr ""
+
+#: patterns/home-classic.php:48
+#: patterns/home-dark.php:102
+#: patterns/home-light.php:28
+msgid "A group of runners on a road during a race"
+msgstr ""
+
+#: patterns/home-classic.php:53
+#: patterns/home-light.php:53
+msgid "Next club race"
+msgstr ""
+
+#: patterns/home-classic.php:54
+msgid "Club Memorial Run · 14 Mar"
+msgstr ""
+
+#: patterns/home-classic.php:68
+msgid "The club is not a running school. It brings together people who already run and want support, advice and company."
+msgstr ""
+
+#: patterns/home-classic.php:75
+#: patterns/home-light.php:106
+msgid "Train when it suits you"
+msgstr ""
+
+#: patterns/home-classic.php:76
+msgid "No fixed sessions. Everyone runs to their own plan and pace, alone or with friends, around town and beyond."
+msgstr ""
+
+#: patterns/home-classic.php:82
+#: patterns/home-light.php:120
+msgid "The club has your back"
+msgstr ""
+
+#: patterns/home-classic.php:83
+msgid "A group that cheers you on and shares advice. The club also organises group race entries, with a discount on entry fees when enough of us sign up."
+msgstr ""
+
+#: patterns/home-classic.php:89
+#: patterns/home-light.php:134
+msgid "Club get-togethers"
+msgstr ""
+
+#: patterns/home-classic.php:90
+msgid "The club memorial run, the annual meeting and an end-of-season party."
+msgstr ""
+
+#: patterns/home-classic.php:97
+msgid "Club motto"
+msgstr ""
+
+#: patterns/home-classic.php:123
+msgid "Races we organise or run as a club. Entries, schedules and results in one place."
+msgstr ""
+
+#: patterns/home-classic.php:127
+msgid "All race results →"
+msgstr ""
+
+#: patterns/home-classic.php:143
+msgid "Old town → lighthouse · about 17 km together, in stages · drinks and lunch"
+msgstr ""
+
+#: patterns/home-classic.php:149
+#: patterns/home-dark.php:254
+#: patterns/home-dark.php:276
+#: patterns/home-dark.php:298
+#: patterns/home-light.php:65
+msgid "Enter"
+msgstr ""
+
+#: patterns/home-classic.php:209
+msgid "The latest posts from the club, race reports and announcements."
+msgstr ""
+
+#: patterns/home-classic.php:215
+msgid "Follow us on Facebook"
+msgstr ""
+
+#: patterns/home-classic.php:216
+msgid "All news →"
+msgstr ""
+
+#: patterns/home-classic.php:292
+msgid "Running stories, races and thoughts from the road. New posts show up here as soon as they go live on the blog."
+msgstr ""
+
+#: patterns/home-classic.php:296
+#: patterns/home-light.php:353
+msgid "Open the blog →"
+msgstr ""
+
+#: patterns/home-classic.php:338
+#: patterns/home-dark.php:332
+#: patterns/home-light.php:362
+msgid "Become a member"
+msgstr ""
+
+#: patterns/home-dark.php
+msgctxt "Pattern title"
+msgid "Homepage: Dark"
+msgstr ""
+
+#: patterns/home-dark.php
+msgctxt "Pattern description"
+msgid "The homepage of the Dark design."
+msgstr ""
+
+#: patterns/home-dark.php:36
+msgid "Everyone runs"
+msgstr ""
+
+#: patterns/home-dark.php:36
+msgid "at their own pace."
+msgstr ""
+
+#: patterns/home-dark.php:46
+msgid "2011"
+msgstr ""
+
+#: patterns/home-dark.php:50
+msgid "founded"
+msgstr ""
+
+#: patterns/home-dark.php:60
+msgid "members"
+msgstr ""
+
+#: patterns/home-dark.php:70
+msgid "blog posts"
+msgstr ""
+
+#: patterns/home-dark.php:76
+msgid "€60"
+msgstr ""
+
+#: patterns/home-dark.php:80
+msgid "membership"
+msgstr ""
+
+#: patterns/home-dark.php:98
+msgid "The town we run in »"
+msgstr ""
+
+#: patterns/home-dark.php:106
+msgid "From the old town and the harbour to the forest trails and the islands."
+msgstr ""
+
+#: patterns/home-dark.php:114
+msgid "News and blog"
+msgstr ""
+
+#: patterns/home-dark.php:118
+msgid "What's happening at the club,"
+msgstr ""
+
+#: patterns/home-dark.php:118
+msgid "at races and on the blog"
+msgstr ""
+
+#: patterns/home-dark.php:124
+msgid "Featured"
+msgstr ""
+
+#: patterns/home-dark.php:144
+#: patterns/home-light.php:151
+msgid "Club news"
+msgstr ""
+
+#: patterns/home-dark.php:178
+#: patterns/home-dark.php:218
+msgid "More"
+msgstr ""
+
+#: patterns/home-dark.php:184
+msgid "President's blog · Long Run Notes"
+msgstr ""
+
+#: patterns/home-dark.php:228
+msgid "Races near you"
+msgstr ""
+
+#: patterns/home-dark.php:232
+msgid "Races we organise or enter as a club, with group entries and a discount on entry fees."
+msgstr ""
+
+#: patterns/home-dark.php:309
+msgid "The club is your support"
+msgstr ""
+
+#: patterns/home-dark.php:313
+msgid "The club is not a running school. You train on your own, to your own plan, and the club is a group that cheers you on, shares advice and shares races and get-togethers with you: the memorial run, the annual meeting and the end-of-season party."
+msgstr ""
+
+#: patterns/home-light.php
+msgctxt "Pattern title"
+msgid "Homepage: Light"
+msgstr ""
+
+#: patterns/home-light.php
+msgctxt "Pattern description"
+msgid "The homepage of the Light design."
+msgstr ""
+
+#: patterns/home-light.php:37
+msgid "Running club"
+msgstr ""
+
+#: patterns/home-light.php:61
+msgid "Old town → lighthouse · 14 Mar"
+msgstr ""
+
+#: patterns/home-light.php:71
+msgid "Membership"
+msgstr ""
+
+#: patterns/home-light.php:75
+msgid "€60 a year"
+msgstr ""
+
+#: patterns/home-light.php:79
+msgid "€30 for retirees and additional family members"
+msgstr ""
+
+#: patterns/home-light.php:83
+msgid "How to join →"
+msgstr ""
+
+#: patterns/home-light.php:93
+msgid "The club is not a running school. The club is your support."
+msgstr ""
+
+#: patterns/home-light.php:110
+msgid "No fixed sessions. Everyone runs to their own plan, around town and beyond."
+msgstr ""
+
+#: patterns/home-light.php:124
+msgid "A group that cheers you on and shares advice. Group race entries and a discount on entry fees."
+msgstr ""
+
+#: patterns/home-light.php:138
+msgid "The memorial run, the annual meeting and the end-of-season party."
+msgstr ""
+
+#: patterns/home-light.php:227
+msgid "All news"
+msgstr ""
+
+#: patterns/home-light.php:240
+msgid "All results →"
+msgstr ""
+
+#: patterns/home-light.php:259
+#: patterns/home-light.php:277
+#: patterns/home-light.php:295
+msgid "Details →"
+msgstr ""
+
+#: public/js/editor/sections.js:127
+#: resources/scripts/editor/sections.js:127
+msgid "Variant"
+msgstr ""
+
+#: public/js/editor/sections.js:130
+#: resources/scripts/editor/sections.js:130
+msgid "Block style"
+msgstr ""
+
+#: public/js/editor/sections.js:147
+#: resources/scripts/editor/sections.js:147
+msgid "Load design content"
+msgstr ""
+
+#: public/js/editor/sections.js:152
+#: resources/scripts/editor/sections.js:152
+msgid "Replaces the block content with the text and images of the chosen design."
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Muted text"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "On primary"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Tertiary"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Soft"
+msgstr ""
+
+#: theme.json
+#: styles/city.json
+#: styles/dark.json
+#: styles/light.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Photo fade"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Photo side"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Barlow Condensed"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header (chosen design)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer (chosen design)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Design preview: Classic"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Design preview: Light"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Design preview: Dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Design preview: City"
+msgstr ""
+
+#: theme.json
+msgctxt "Style variation name"
+msgid "Classic"
+msgstr ""
+
+#: styles/city.json
+msgctxt "Style variation name"
+msgid "City"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr ""
+
+#: styles/light.json
+msgctxt "Style variation name"
+msgid "Light"
+msgstr ""

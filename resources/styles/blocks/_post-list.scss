@@ -1,0 +1,22 @@
+@use '../settings/tokens' as *;
+@use '../tools/mq' as *;
+
+// b-post-list: club news in a grid.
+.b-post-list {
+  padding: 64px 0 96px;
+  background: ui(page);
+
+  .wp-block-post-template {
+    display: grid;
+    gap: 32px 24px;
+    margin: 0;
+    padding: 0;
+
+    @include mq(sm) { grid-template-columns: repeat(2, 1fr); }
+    @include mq(md) { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  &__empty {
+    font-size: 18px;
+  }
+}

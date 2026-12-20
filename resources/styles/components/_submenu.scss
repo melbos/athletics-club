@@ -1,0 +1,155 @@
+@use '../settings/tokens' as *;
+
+// c-submenu: a menu item with a drop-down list of sub-pages. The item looks like the other menu
+// items of the design (it is a c-nav__item inside the design's .nav); the list has one variant per
+// design. Opens on hover and focus (CSS), and with the toggle button (js-submenu, is-open).
+
+.c-submenu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  &__item {
+    margin: 0;
+  }
+
+  &__toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin-block: -6px; // takes no height, so the item lines up with the other menu items
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  &__icon {
+    display: block;
+    transition: transform 0.15s ease;
+  }
+
+  &__list {
+    position: absolute;
+    top: 100%;
+    left: -18px;
+    z-index: 50;
+    min-width: 230px;
+    margin: 12px 0 0;
+    padding: 8px;
+    list-style: none;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+
+    // keeps the list open while the pointer crosses the gap to it
+    &::before {
+      content: '';
+      position: absolute;
+      inset: -14px 0 auto;
+      height: 14px;
+    }
+  }
+
+  &__list li {
+    margin: 0;
+  }
+
+  &__list a {
+    display: block;
+    padding: 10px 14px;
+    color: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    text-transform: none;
+    letter-spacing: normal;
+    white-space: nowrap;
+  }
+
+  &:hover &__list,
+  &:focus-within &__list,
+  &.is-open &__list {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+
+  &:hover &__icon,
+  &.is-open &__icon {
+    transform: rotate(180deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__list,
+    &__icon {
+      transition: none;
+    }
+  }
+
+  // ---- variants: one per design ----------------------------------------------------------------
+
+  &--classic &__list {
+    border: 1px solid #E3DED3;
+    border-top: 3px solid #8CD600;
+    border-radius: 0 0 10px 10px;
+    background: #FFFFFF;
+    color: #0F2A44;
+    box-shadow: 0 12px 32px rgba(15, 42, 68, 0.14);
+  }
+
+  &--classic &__list a:hover,
+  &--classic &__list a:focus-visible {
+    background: #DDF4F8;
+    border-radius: 6px;
+  }
+
+  &--light &__list {
+    border: 1px solid #E4E7EB;
+    border-radius: 14px;
+    background: #FFFFFF;
+    color: #111827;
+    box-shadow: 0 16px 40px rgba(17, 24, 39, 0.12);
+  }
+
+  &--light &__list a:hover,
+  &--light &__list a:focus-visible {
+    background: #BDEBF2;
+    border-radius: 999px;
+  }
+
+  &--dark &__list {
+    border-top: 3px solid #8CD600;
+    background: #0B1220;
+    color: #FFFFFF;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+
+  &--dark &__list a:hover,
+  &--dark &__list a:focus-visible {
+    color: #8CD600;
+  }
+
+  &--city &__list {
+    background: #111A3A;
+    color: #FFFFFF;
+  }
+
+  &--city &__list a {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  &--city &__list a:hover,
+  &--city &__list a:focus-visible {
+    color: #8CD600;
+  }
+}

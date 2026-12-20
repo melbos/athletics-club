@@ -1,0 +1,13 @@
+// Design tokens. Values come from the active style (theme.json settings.custom.ui), so they change
+// with the design chosen in Appearance > Editor > Styles, in the editor and on the site alike.
+
+$font-heading: 'Barlow Condensed', sans-serif;
+$font-body: Inter, system-ui, sans-serif;
+
+@function ui($path) {
+  @return var(--wp--custom--ui--#{$path});
+}
+
+$container: 1200px;
+$container-narrow: 820px;
+$gutter: 24px;
