@@ -25,8 +25,7 @@ The four homepages, headers and footers are generated from the design canvases b
 `design-to-components.py` (in the development folder): `patterns/*-<design>.php` and
 `resources/styles/{blocks,components}/generated/`. Change the design and generate again; do not
 edit those files by hand. The theme's patterns are made with the profile `theme`: English text from
-`content-en.json`, every string translatable, stock photos and generic page links. The profile
-`club` writes the club's own patterns to its child theme.
+`content-en.json`, every string translatable, stock photos and generic page links.
 
 ## Build
 
