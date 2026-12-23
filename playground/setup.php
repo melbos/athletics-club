@@ -45,7 +45,7 @@ $pages = array(
 		$para( 'We are a recreational running club, founded in 2011 by a few friends who ran the same harbour path every morning. Today we are more than a hundred members, from beginners to marathon runners.' )
 		. $head( 'What we believe in' )
 		. $list( array( 'Everyone runs at their own pace, and nobody is left behind.', 'Training is free for members; races are a celebration, not a test.', 'We look after our town: every race we organise ends with a clean-up.' ) )
-		. $para( 'Read about our <a href="/about/history/">history</a>, meet the <a href="/about/coaches/">coaches</a> or see the <a href="/about/records/">club records</a>.' ),
+		. $para( 'Read about our <a href="/about/history/">history</a>, meet the <a href="/coaches/">coaches</a> or see the <a href="/about/records/">club records</a>.' ),
 	),
 	'history'    => array(
 		'History',
@@ -55,7 +55,7 @@ $pages = array(
 	),
 	'coaches'    => array(
 		'Coaches',
-		'about',
+		0,
 		$para( 'Our coaches are club members with a coaching licence. They plan the training and answer your questions.' )
 		. $people( array( array( 'Name Surname', 'Head coach', 'Marathon and half marathon. Plans the weekly training.' ), array( 'Name Surname', 'Beginners\' coach', 'Leads the beginners\' group from the first kilometre.' ), array( 'Name Surname', 'Trail coach', 'Hills, trails and the long Sunday runs.' ) ) ),
 	),
@@ -67,7 +67,7 @@ $pages = array(
 	),
 	'sponsors'   => array(
 		'Sponsors',
-		'about',
+		0,
 		$para( 'Our races and training are free for members thanks to local businesses who believe in sport for everyone.' )
 		. $list( array( '<strong>Main sponsor:</strong> Company Name', '<strong>Race partner:</strong> Company Name', '<strong>Friends of the club:</strong> Company Name, Company Name, Company Name' ) )
 		. $para( 'Would you like to support the club? <a href="/contact/">Write to us</a>.' ),
@@ -151,13 +151,6 @@ foreach ( $posts as $title => $text ) {
 		)
 	);
 }
-
-// The theme links to /coaches/ and /sponsors/; in the demo they are sub-pages of About.
-wp_mkdir_p( WP_CONTENT_DIR . '/mu-plugins' );
-file_put_contents(
-	WP_CONTENT_DIR . '/mu-plugins/athletics-club-demo.php',
-	"<?php\nadd_action( 'template_redirect', static function () {\n\tif ( is_404() && preg_match( '#^/(coaches|sponsors|history|records)/?$#', (string) parse_url( \$_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), \$m ) ) {\n\t\twp_safe_redirect( home_url( '/about/' . \$m[1] . '/' ), 301 );\n\t\texit;\n\t}\n} );\n"
-);
 
 update_option( 'permalink_structure', '/%postname%/' );
 flush_rewrite_rules();
